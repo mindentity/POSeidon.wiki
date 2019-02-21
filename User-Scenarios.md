@@ -15,7 +15,7 @@
 ## User Scenario III
 * First, user has to open the application.
 * Then she has to click search bar and type keywords to find products.
-* After that if she types a word incorrectly, she could delete some chars on the search bar.
+* After that if she types a word incorrectly, she should delete some chars on the search bar.
 ### Acceptance Criteria
 * As a user, she wants to delete char(s) on the search bar.
 ## User Scenario IV
