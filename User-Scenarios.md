@@ -1,4 +1,3 @@
-# USER SCENARIOS
 ## User Scenario I
 * First user has to open the application.
 * Then she has to add products that are sold recently.
