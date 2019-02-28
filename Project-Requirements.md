@@ -9,7 +9,7 @@
    * **1.1.4 Weight/Amount of Product Mechanism**   
        There shall be a mechanism such that user shall be able to choose weight or amount of the product depends to product type. And system shall calculate price according to its weight/amount.
    * **1.1.5 Stock Tracking**   
-       There shall be a mechanism such 
+       There shall be a mechanism such that users shall be able to track sold and available products.
 
 * **1.2 User Requirements**
    * **1.2.1 Product Creation**  
