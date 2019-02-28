@@ -16,6 +16,6 @@
           * **1.2.1.1** A user shall be able to create a product by manually or reading its barcode. And also user should be able to choose an image for each product.  
           * **1.2.1.2** Product creation shall require a product title, price per defined weight/amount, a related image of product.
    * **1.2.2 Searching**  
-          * **1.2.2.1** The user shall be able to search a product with a given set of keywords.
-          * **1.2.2.2** Searching shall ignore case-sensitivity that comes from set of keywords given by users.
-
+          * **1.2.2.1** The user shall be able to search a product with a given set of keywords.                               
+          * **1.2.2.2** Searching shall ignore case-sensitivity that comes from set of keywords given by users.                       
+          * **1.2.2.3** The user shall be able to delete some parts of search keywords. 
