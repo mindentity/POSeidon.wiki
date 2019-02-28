@@ -8,7 +8,7 @@
        There shall be a billing mechanism such that user shall be able to see total price of recently sold products.
    * **1.1.4 Weight/Amount of Product Mechanism**   
        There shall be a mechanism such that user shall be able to choose weight or amount of the product depends to product type. And system shall calculate price according to its weight/amount.
-   * **1.1.4 Stock Tracking**   
+   * **1.1.5 Stock Tracking**   
        There shall be a mechanism such 
 
 * **1.2 User Requirements**
