@@ -1,6 +1,6 @@
 ##  1. Functional Requirements
 * **1.1 System Requirements**
-   * **1.1.1 Prouct Search**                                                                                                         
+   * **1.1.1 Product Search**                                                                                                         
        There shall be a search mechanism such that user shall be able to find products by typing some letters that is a part of the product name.
    * **1.1.2 Product Creation Mechanism**   
        There shall be a product creation mechanism such that user should be able to add products to the system.
