@@ -10,14 +10,20 @@
        There shall be a mechanism such that user shall be able to choose weight or amount of the product depends to product type. And system shall calculate price according to its weight/amount.
    * **1.1.5 Stock Tracking**   
        There shall be a mechanism such that users shall be able to track sold and available products.
+   * **1.1.6 Database**   
+       There shall be database mechanism such that the information related to products can be stored.
 
 * **1.2 User Requirements**
    * **1.2.1 Product Creation**  
-          * **1.2.1.1** The user shall be able to create a product by manually or reading its barcode. And also user should be able to choose an image for each product.  
-          * **1.2.1.2** Product creation shall require a product title, price per defined weight/amount, a related image of product.
+      * **1.2.1.1** The user shall be able to create a product by manually or reading its barcode. And also user should be able to choose an image for each product.  
+      * **1.2.1.2** Product creation shall require a product title, price per defined weight/amount, a related image of product.
    * **1.2.2 Searching**  
-          * **1.2.2.1** The user shall be able to search a product with a given set of keywords.                               
-          * **1.2.2.2** Searching shall ignore case-sensitivity that comes from set of keywords given by users.                       
-          * **1.2.2.3** The user shall be able to delete some parts of search keywords.
+      * **1.2.2.1** The user shall be able to search a product with a given set of keywords.                               
+      * **1.2.2.2** Searching shall ignore case-sensitivity that comes from set of keywords given by users.                       
+      * **1.2.2.3** The user shall be able to delete some parts of search keywords.
    * **1.2.3 Billing**  
-          * **1.2.3.1** The user shall enter the exact amount/weight of sold product in order to add total price of sale.
+      * **1.2.3.1** The user shall enter the exact amount/weight of sold product in order to add total price of sale.
+
+##  2. Non-Functional Requirements
+   * **2.1 Usability**
+       - The platform shall be easy to use and easily learnable.
