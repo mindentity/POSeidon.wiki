@@ -11,7 +11,7 @@
    * **1.1.5 Stock Tracking**   
        There shall be a mechanism such that users shall be able to track sold and available products.
    * **1.1.6 Database**   
-       There shall be database mechanism such that the information related to products can be stored.
+       There shall be a database mechanism such that the information related to products can be stored.
 
 * **1.2 User Requirements**
    * **1.2.1 Product Creation**  
