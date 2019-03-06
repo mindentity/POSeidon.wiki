@@ -26,4 +26,6 @@
 
 ##  2. Non-Functional Requirements
    * **2.1 Usability**
-       - The platform shall be easy to use and easily learnable.
+       - The program shall be easy to use and easily learnable.
+   * **2.2 Performance**
+       - The program shall perform the operations in a reasonable amount of time.
