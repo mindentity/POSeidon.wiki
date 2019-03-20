@@ -1,1 +1,0 @@
-![software_architecture](https://user-images.githubusercontent.com/25671417/54323204-3a672900-4609-11e9-9735-d0b054c07838.png)
